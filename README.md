@@ -1,7 +1,7 @@
 # Recep-ie-i-transmisie-Hamming---Proiect-bti-2026
 Codare Hamming: transmisie și recepție în terminal (C)
 
-Aplicație CLI în C care rezolvă pas cu pas, ca la seminar, problemele de codare Hamming pentru orice număr de biți de date (nu doar Hamming (7,4)):
+Aplicație CLI în C care rezolvă pas cu pas, ca la seminar, problemele de codare Hamming pentru orice număr de biți de date :
 
 Transmisie: dintr-un mesaj M obține vectorul Hamming v care se trimite.
 Recepție: dintr-un vector receptat v verifică, corectează eroarea și reconstruiește M.
